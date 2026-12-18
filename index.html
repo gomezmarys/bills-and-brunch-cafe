@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bills and &amp; Brunch Cafe/title>
+        <!--Tailwind css that goes in the head so the styles load before the page shows-->
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>        
+</head>
+<body>
+    <header>
+        <nav>
+            <a href= "#">Bills &amp; Brunch Cafe</a>
+            <ul>
+                <!--Each href # goes to the section with the id so anchor nav-->
+                <li><a href="#about">About</li>
+                <li><a href="#products">Menu</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href= "#locaton">Location</a></li>
+                <li><a href= "#chat">Chat with Us</a></li>
+            </ul>
+        </nav>
+    </header> 
+<main>
+    <section>
+        <h1>Bills &amp; Brunch Cafe</h1>
+    </section>
+<!-- These are the products aka menu but products is what the assignment requires, Customers should just see menu. Also the nav link lands here -->
+ <!--About-->
+    <section id="about">
+        <h2>Our Story</h2>
+    </section>
+
+    <section id="products">
+        <h2>The Menu</h2>
+<!--This is meant to be empty bc the challenge A has the js that builds the product cards then drops then here in the div-->
+        <div id="products-grid"></div>
+    </section>
+
+    <!--Hours-->
+    <section id="hours">
+        <h2>Our Hours</h2>
+    </section>
+
+     <!--Hours-->
+    <section id="location">
+        <h2>Find Us</h2>
+    </section>
+
+     <!--AI chatbot-->
+    <section id="chat">
+        <h2>Chat with Us</h2>
+    </section>
+</main>
+
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2026 Made by Marys Gomez @ CodeX Academy</p>
+    </footer>
+<!--JS goes last right before closing body tag so every element above can be found when getElementid looks for it-->
+<script src="script.js"></script>
+
+</body>
+</html>
