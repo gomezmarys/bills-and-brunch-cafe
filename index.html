@@ -3,20 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bills and &amp; Brunch Cafe/title>
+    <title>Bills &amp; Brunch Cafe/title>
         <!--Tailwind css that goes in the head so the styles load before the page shows-->
 <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>        
 </head>
-<body>
-    <header>
-        <nav>
-            <a href= "#">Bills &amp; Brunch Cafe</a>
-            <ul>
+<!--The same colors from sign-up page Bills and Brunch, theme is the new names like a key -->
+<style type="text/tailwindcss">
+  @theme {
+    --color-navy: #1f3a5f;
+    --color-heritage: #c8313b;
+    --color-ivory: #fbf9f4;
+    --color-gold: #d4af37;
+    --color-ink: #0f1a2b;
+    --font-serif: Georgia, "Times New Roman", serif;
+  }
+</style>
+<body class="bg-ivory text-ink">
+    <header class ="sticky top-0 bg-navy text-ivory px-4 py-4">
+        <nav class="flex flex-wrap justify-between items-center gap-3">
+            <a href= "#" class="font serif text-3xl font-bold text-gold">Bills &amp; Brunch Cafe</a>
+            <ul class="flex flex-wrap gap-4 text-sm">
                 <!--Each href # goes to the section with the id so anchor nav-->
-                <li><a href="#about">About</li>
+                <li><a href="#about">About</a></li>
                 <li><a href="#products">Menu</a></li>
                 <li><a href="#hours">Hours</a></li>
-                <li><a href= "#locaton">Location</a></li>
+                <li><a href= "#location">Location</a></li>
                 <li><a href= "#chat">Chat with Us</a></li>
             </ul>
         </nav>
@@ -28,28 +39,28 @@
 <!-- These are the products aka menu but products is what the assignment requires, Customers should just see menu. Also the nav link lands here -->
  <!--About-->
     <section id="about">
-        <h2>Our Story</h2>
+        <h2 class="font-serif text-3xl text-heritage">Our Story</h2>
     </section>
 
     <section id="products">
-        <h2>The Menu</h2>
+        <h2 class="font-serif text-3xl text-heritage">The Menu</h2>
 <!--This is meant to be empty bc the challenge A has the js that builds the product cards then drops then here in the div-->
         <div id="products-grid"></div>
     </section>
 
     <!--Hours-->
     <section id="hours">
-        <h2>Our Hours</h2>
+        <h2 class="font-serif text-3xl text-heritage">Our Hours</h2>
     </section>
 
      <!--Hours-->
     <section id="location">
-        <h2>Find Us</h2>
+        <h2 class="font-serif text-3xl text-heritage">Find Us</h2>
     </section>
 
      <!--AI chatbot-->
     <section id="chat">
-        <h2>Chat with Us</h2>
+        <h2 class="font-serif text-3xl text-heritage">Chat with Us</h2>
     </section>
 </main>
 
